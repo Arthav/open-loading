@@ -392,6 +392,37 @@ export const loaderDefinitions = [
   },
   {
     ...base,
+    id: "map-radar",
+    name: "Map Radar",
+    componentName: "MapRadar",
+    type: "inline",
+    useCases: [
+      "location lookup",
+      "inline pending"
+    ],
+    category: "inline",
+    complexity: "low",
+    supportsMessage: true,
+    supportsError: false,
+    motionLevel: "moderate",
+    tags: [
+      "map",
+      "radar"
+    ],
+    previewMessage: "Locating nearby places...",
+    agentNotes: {
+      schemaVersion: "1.0",
+      status: "stable",
+      addWhen: "Use during location lookup when progress is unknown.",
+      avoidWhen: "Avoid when exact progress or recovery actions are available.",
+      safeToModify: [
+        "message copy",
+        "animation timing"
+      ]
+    }
+  },
+  {
+    ...base,
     id: "queue-beacon",
     name: "Queue Beacon",
     componentName: "QueueBeacon",

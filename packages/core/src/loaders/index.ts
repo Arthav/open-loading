@@ -6,6 +6,7 @@ export { ErrorRetry } from "./ErrorRetry.js";
 export { FileImportStack } from "./FileImportStack.js";
 export { NeuralGalaxy } from "./NeuralGalaxy.js";
 export { ProgressPulse } from "./ProgressPulse.js";
+export { MapRadar } from "./MapRadar.js";
 export { QueueBeacon } from "./QueueBeacon.js";
 export { RouteReveal } from "./RouteReveal.js";
 export { SimpleSpinner } from "./SimpleSpinner.js";
