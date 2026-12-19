@@ -86,37 +86,6 @@ export const loaderDefinitions = [
   },
   {
     ...base,
-    id: "audio-meter",
-    name: "Audio Meter",
-    componentName: "AudioMeter",
-    type: "inline",
-    useCases: [
-      "audio preview",
-      "inline pending"
-    ],
-    category: "inline",
-    complexity: "low",
-    supportsMessage: true,
-    supportsError: false,
-    motionLevel: "moderate",
-    tags: [
-      "audio",
-      "meter"
-    ],
-    previewMessage: "Preparing audio...",
-    agentNotes: {
-      schemaVersion: "1.0",
-      status: "stable",
-      addWhen: "Use during audio preview when progress is unknown.",
-      avoidWhen: "Avoid when exact progress or recovery actions are available.",
-      safeToModify: [
-        "message copy",
-        "animation timing"
-      ]
-    }
-  },
-  {
-    ...base,
     id: "simple-spinner",
     name: "Simple Spinner",
     componentName: "SimpleSpinner",
@@ -159,6 +128,37 @@ export const loaderDefinitions = [
       avoidWhen:
         "Avoid for page loads, multi-step imports, AI reasoning, or recoverable errors that need more context than a button can hold.",
       safeToModify: ["message copy", "glyph size", "animation timing", "accent tone"]
+    }
+  },
+  {
+    ...base,
+    id: "audio-meter",
+    name: "Audio Meter",
+    componentName: "AudioMeter",
+    type: "inline",
+    useCases: [
+      "audio preview",
+      "inline pending"
+    ],
+    category: "inline",
+    complexity: "low",
+    supportsMessage: true,
+    supportsError: false,
+    motionLevel: "moderate",
+    tags: [
+      "audio",
+      "meter"
+    ],
+    previewMessage: "Preparing audio...",
+    agentNotes: {
+      schemaVersion: "1.0",
+      status: "stable",
+      addWhen: "Use during audio preview when progress is unknown.",
+      avoidWhen: "Avoid when exact progress or recovery actions are available.",
+      safeToModify: [
+        "message copy",
+        "animation timing"
+      ]
     }
   },
   {
