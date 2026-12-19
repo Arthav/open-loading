@@ -64,37 +64,6 @@ const base = {
 export const loaderDefinitions = [
   {
     ...base,
-    id: "focus-ring",
-    name: "Focus Ring",
-    componentName: "FocusRing",
-    type: "inline",
-    useCases: [
-      "camera initialization",
-      "inline pending"
-    ],
-    category: "inline",
-    complexity: "low",
-    supportsMessage: true,
-    supportsError: false,
-    motionLevel: "moderate",
-    tags: [
-      "focus",
-      "ring"
-    ],
-    previewMessage: "Focusing camera...",
-    agentNotes: {
-      schemaVersion: "1.0",
-      status: "stable",
-      addWhen: "Use during camera initialization when progress is unknown.",
-      avoidWhen: "Avoid when exact progress or recovery actions are available.",
-      safeToModify: [
-        "message copy",
-        "animation timing"
-      ]
-    }
-  },
-  {
-    ...base,
     id: "thinking-orbit",
     name: "Thinking Orbit",
     componentName: "ThinkingOrbit",
@@ -273,6 +242,37 @@ export const loaderDefinitions = [
       addWhen: "Use when the final layout shape is more useful than a centered spinner.",
       avoidWhen: "Avoid if the eventual content shape is unknown.",
       safeToModify: ["row count", "row width", "sheen speed"]
+    }
+  },
+  {
+    ...base,
+    id: "focus-ring",
+    name: "Focus Ring",
+    componentName: "FocusRing",
+    type: "inline",
+    useCases: [
+      "camera initialization",
+      "inline pending"
+    ],
+    category: "inline",
+    complexity: "low",
+    supportsMessage: true,
+    supportsError: false,
+    motionLevel: "moderate",
+    tags: [
+      "focus",
+      "ring"
+    ],
+    previewMessage: "Focusing camera...",
+    agentNotes: {
+      schemaVersion: "1.0",
+      status: "stable",
+      addWhen: "Use during camera initialization when progress is unknown.",
+      avoidWhen: "Avoid when exact progress or recovery actions are available.",
+      safeToModify: [
+        "message copy",
+        "animation timing"
+      ]
     }
   },
   {
