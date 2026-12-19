@@ -316,6 +316,37 @@ export const loaderDefinitions = [
   },
   {
     ...base,
+    id: "tile-mosaic",
+    name: "Tile Mosaic",
+    componentName: "TileMosaic",
+    type: "inline",
+    useCases: [
+      "image gallery",
+      "inline pending"
+    ],
+    category: "inline",
+    complexity: "low",
+    supportsMessage: true,
+    supportsError: false,
+    motionLevel: "moderate",
+    tags: [
+      "tile",
+      "mosaic"
+    ],
+    previewMessage: "Preparing thumbnails...",
+    agentNotes: {
+      schemaVersion: "1.0",
+      status: "stable",
+      addWhen: "Use during image gallery when progress is unknown.",
+      avoidWhen: "Avoid when exact progress or recovery actions are available.",
+      safeToModify: [
+        "message copy",
+        "animation timing"
+      ]
+    }
+  },
+  {
+    ...base,
     id: "tool-call-trace",
     name: "Tool Call Trace",
     componentName: "ToolCallTrace",

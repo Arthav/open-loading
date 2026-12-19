@@ -11,6 +11,7 @@ export { RouteReveal } from "./RouteReveal.js";
 export { SimpleSpinner } from "./SimpleSpinner.js";
 export { SkeletonWave } from "./SkeletonWave.js";
 export { ThinkingOrbit } from "./ThinkingOrbit.js";
+export { TileMosaic } from "./TileMosaic.js";
 export { ToolCallTrace } from "./ToolCallTrace.js";
 export { TypingDots } from "./TypingDots.js";
 export { OpenLoadingStyles } from "./styles.js";
