@@ -132,6 +132,37 @@ export const loaderDefinitions = [
   },
   {
     ...base,
+    id: "audio-meter",
+    name: "Audio Meter",
+    componentName: "AudioMeter",
+    type: "inline",
+    useCases: [
+      "audio preview",
+      "inline pending"
+    ],
+    category: "inline",
+    complexity: "low",
+    supportsMessage: true,
+    supportsError: false,
+    motionLevel: "moderate",
+    tags: [
+      "audio",
+      "meter"
+    ],
+    previewMessage: "Preparing audio...",
+    agentNotes: {
+      schemaVersion: "1.0",
+      status: "stable",
+      addWhen: "Use during audio preview when progress is unknown.",
+      avoidWhen: "Avoid when exact progress or recovery actions are available.",
+      safeToModify: [
+        "message copy",
+        "animation timing"
+      ]
+    }
+  },
+  {
+    ...base,
     id: "route-reveal",
     name: "Route Reveal",
     componentName: "RouteReveal",

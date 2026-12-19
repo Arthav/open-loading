@@ -47,6 +47,7 @@ import {
   ProgressPulse,
   QueueBeacon,
   RouteReveal,
+  AudioMeter,
   SimpleSpinner,
   SkeletonWave,
   ThinkingOrbit,
@@ -94,6 +95,7 @@ const componentMap: Record<string, LoaderComponent> = {
   ProgressPulse,
   QueueBeacon,
   RouteReveal,
+  AudioMeter,
   SimpleSpinner,
   SkeletonWave,
   ThinkingOrbit,
@@ -190,6 +192,7 @@ const useCaseGroups: Array<{
 
 const apiExports = [
   "ThinkingOrbit",
+  "AudioMeter",
   "SimpleSpinner",
   "ButtonHold",
   "TypingDots",
