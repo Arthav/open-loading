@@ -8,6 +8,7 @@ export { NeuralGalaxy } from "./NeuralGalaxy.js";
 export { ProgressPulse } from "./ProgressPulse.js";
 export { QueueBeacon } from "./QueueBeacon.js";
 export { RouteReveal } from "./RouteReveal.js";
+export { AudioMeter } from "./AudioMeter.js";
 export { SimpleSpinner } from "./SimpleSpinner.js";
 export { SkeletonWave } from "./SkeletonWave.js";
 export { ThinkingOrbit } from "./ThinkingOrbit.js";
