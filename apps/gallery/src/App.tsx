@@ -49,6 +49,7 @@ import {
   RouteReveal,
   SimpleSpinner,
   SkeletonWave,
+  FocusRing,
   ThinkingOrbit,
   ToolCallTrace,
   TypingDots,
@@ -96,6 +97,7 @@ const componentMap: Record<string, LoaderComponent> = {
   RouteReveal,
   SimpleSpinner,
   SkeletonWave,
+  FocusRing,
   ThinkingOrbit,
   ToolCallTrace,
   TypingDots
@@ -189,6 +191,7 @@ const useCaseGroups: Array<{
 ];
 
 const apiExports = [
+  "FocusRing",
   "ThinkingOrbit",
   "SimpleSpinner",
   "ButtonHold",
