@@ -15,6 +15,7 @@ import {
   SimpleSpinner,
   SkeletonWave,
   ThinkingOrbit,
+  TileMosaic,
   ToolCallTrace,
   TypingDots
 } from "./index.js";
@@ -33,6 +34,7 @@ const componentMap: Record<string, LoaderComponent> = {
   SimpleSpinner,
   SkeletonWave,
   ThinkingOrbit,
+  TileMosaic,
   ToolCallTrace,
   TypingDots
 };

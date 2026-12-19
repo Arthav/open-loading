@@ -50,6 +50,7 @@ import {
   SimpleSpinner,
   SkeletonWave,
   ThinkingOrbit,
+  TileMosaic,
   ToolCallTrace,
   TypingDots,
   type LoaderComponent,
@@ -97,6 +98,7 @@ const componentMap: Record<string, LoaderComponent> = {
   SimpleSpinner,
   SkeletonWave,
   ThinkingOrbit,
+  TileMosaic,
   ToolCallTrace,
   TypingDots
 };
@@ -201,6 +203,7 @@ const apiExports = [
   "SkeletonWave",
   "EmptySearch",
   "AIStream",
+  "TileMosaic",
   "ToolCallTrace",
   "ErrorRetry",
   "NeuralGalaxy",
