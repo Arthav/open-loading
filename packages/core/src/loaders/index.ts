@@ -10,6 +10,7 @@ export { QueueBeacon } from "./QueueBeacon.js";
 export { RouteReveal } from "./RouteReveal.js";
 export { SimpleSpinner } from "./SimpleSpinner.js";
 export { SkeletonWave } from "./SkeletonWave.js";
+export { FocusRing } from "./FocusRing.js";
 export { ThinkingOrbit } from "./ThinkingOrbit.js";
 export { ToolCallTrace } from "./ToolCallTrace.js";
 export { TypingDots } from "./TypingDots.js";
